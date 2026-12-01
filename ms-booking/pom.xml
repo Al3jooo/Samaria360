@@ -23,7 +23,7 @@
         <!-- La misma versión de Spring Cloud que el API Gateway: trae Spring Cloud CircuitBreaker y Resilience4j -->
         <spring-cloud.version>2025.0.3</spring-cloud.version>
         <!-- No gestionadas por el BOM de Spring Boot: versión explícita, la misma que ms-auth -->
-        <springdoc.version>2.10.0</springdoc.version>
+        <springdoc.version>2.10.1</springdoc.version>
         <archunit.version>1.5.1</archunit.version>
     </properties>
 
@@ -140,7 +140,7 @@
             <!-- Valida cada evento publicado contra docs/sad/api/eventos.schema.json (ADR-011). Solo pruebas. -->
             <groupId>com.networknt</groupId>
             <artifactId>json-schema-validator</artifactId>
-            <version>1.5.8</version>
+            <version>3.0.9</version>
             <scope>test</scope>
         </dependency>
         <dependency>
